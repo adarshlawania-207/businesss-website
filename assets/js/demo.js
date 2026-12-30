@@ -1,12 +1,12 @@
-/* Sample websites: form WhatsApp par bhejna + mithai order list */
+/* Demo websites: forms to WhatsApp + restaurant order builder */
 (function () {
   "use strict";
 
-  /* Saare demo form: fields bharo -> WhatsApp par ready message khulega */
+  /* All demo forms: fill fields -> ready WhatsApp message opens */
   document.querySelectorAll("[data-wa-form]").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var lines = [form.getAttribute("data-intro") || "Namaste!"];
+      var lines = [form.getAttribute("data-intro") || "Hello!"];
       form.querySelectorAll("[data-label]").forEach(function (field) {
         var v = field.value.trim();
         if (v) lines.push(field.getAttribute("data-label") + ": " + v);
@@ -15,11 +15,11 @@
     });
   });
 
-  /* Mithai shop: order list (250 gram ke hisaab se) */
+  /* Restaurant: order list builder */
   var orderListEl = document.getElementById("orderList");
   if (!orderListEl) return;
 
-  var cart = new Map(); /* naam -> {price (250g ka), qty (250g wale dabbe)} */
+  var cart = new Map(); /* name -> {price, qty, unit} */
 
   function money(n) { return "₹" + n.toLocaleString("en-IN"); }
 
@@ -32,34 +32,33 @@
       html +=
         '<div class="order-item">' +
           '<span class="o-name">' + name + "</span>" +
-          '<button type="button" class="qty-btn" data-dec="' + name + '" aria-label="' + name + ' kam karein">−</button>' +
-          '<span class="o-qty">' + (item.qty * 250) + " gram</span>" +
-          '<button type="button" class="qty-btn" data-inc="' + name + '" aria-label="' + name + ' badhayein">+</button>' +
+          '<button type="button" class="qty-btn" data-dec="' + name + '" aria-label="One less ' + name + '">−</button>' +
+          '<span class="o-qty">' + item.qty + " × " + item.unit + "</span>" +
+          '<button type="button" class="qty-btn" data-inc="' + name + '" aria-label="One more ' + name + '">+</button>' +
           "<b>" + money(amt) + "</b>" +
-          '<button type="button" class="remove-btn" data-remove="' + name + '">Hatao</button>' +
+          '<button type="button" class="remove-btn" data-remove="' + name + '">Remove</button>' +
         "</div>";
     });
 
     if (cart.size === 0) {
-      orderListEl.innerHTML = '<p class="order-empty">Abhi order list khaali hai. Upar se mithai chunein — har dabba 250 gram ka hai.</p>';
+      orderListEl.innerHTML = '<p class="order-empty">Your plate is empty. Tap <b>Add</b> on any dish above to start an order.</p>';
     } else {
       orderListEl.innerHTML = html +
-        '<div class="order-total"><span>Kul lagbhag</span><span>' + money(total) + "</span></div>";
+        '<div class="order-total"><span>Total (approx.)</span><span>' + money(total) + "</span></div>";
     }
 
     var btn = document.getElementById("orderWa");
     if (btn) {
-      var lines = ["Namaste! Mujhe mithai order karna hai:"];
+      var lines = ["Hello! I'd like to order:"];
       cart.forEach(function (item, name) {
-        lines.push("• " + name + " — " + item.qty * 250 + " gram (" + money(item.price * item.qty) + ")");
+        lines.push("• " + name + " — " + item.qty + " × " + item.unit + " (" + money(item.price * item.qty) + ")");
       });
-      lines.push("Kul: " + money(total));
+      lines.push("Total: " + money(total));
       btn.setAttribute("href", window.waUrl(lines.join("\n")));
       btn.setAttribute("target", "_blank");
       btn.setAttribute("rel", "noopener");
     }
 
-    /* Neeche sticky wala button: order ho to seedha WhatsApp, warna order list tak scroll */
     var bar = document.getElementById("orderWaBar");
     if (bar && btn) {
       if (cart.size > 0) {
@@ -75,7 +74,7 @@
     document.querySelectorAll("[data-add]").forEach(function (b) {
       var inCart = cart.has(b.getAttribute("data-add"));
       b.classList.toggle("added", inCart);
-      b.textContent = inCart ? "Jod diya ✓" : b.getAttribute("data-add-label");
+      b.textContent = inCart ? "Added ✓" : b.getAttribute("data-add-label");
     });
   }
 
@@ -83,11 +82,9 @@
     btn.addEventListener("click", function () {
       var name = btn.getAttribute("data-add");
       var price = parseInt(btn.getAttribute("data-price"), 10);
-      if (cart.has(name)) {
-        cart.get(name).qty += 1;
-      } else {
-        cart.set(name, { price: price, qty: 1 });
-      }
+      var unit = btn.getAttribute("data-unit") || "item";
+      if (cart.has(name)) cart.get(name).qty += 1;
+      else cart.set(name, { price: price, qty: 1, unit: unit });
       render();
       document.getElementById("orderSection").scrollIntoView({ behavior: "smooth", block: "start" });
     });

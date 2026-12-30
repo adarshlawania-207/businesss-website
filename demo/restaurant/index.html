@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron Table (Demo) — Modern Indian Restaurant Website</title>
+<meta name="description" content="Demo restaurant website: menu with prices, chef's specials, WhatsApp ordering, timings and directions.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#9A3412">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/demo.css">
+</head>
+<body class="demo" data-demo="restaurant">
+
+<div class="sample-strip">
+  <div class="wrap">
+    <span><b>DEMO WEBSITE</b> — Saffron Table is a sample restaurant, created to show what's possible.</span>
+    <a href="../../index.html#contact">Get one for your restaurant →</a>
+  </div>
+</div>
+
+<header class="demo-header">
+  <div class="wrap">
+    <span class="shop-eyebrow">Restaurant · Agra</span>
+    <p class="shop-name">Saffron Table</p>
+    <p class="shop-tag">Modern Indian dining, slow-cooked gravies and fresh tandoor — now serving in Sikandra, Agra.</p>
+    <nav class="head-links" aria-label="On this page">
+      <a href="#menu">Menu</a>
+      <a href="#specials">Chef's Specials</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="demo-hero" aria-label="Restaurant dishes">
+    <div class="hero-card">
+      <img src="../../assets/img/restaurant-hero.jpg" width="1100" height="922" alt="Butter chicken, biryani, paneer curry and garlic naan served on a dark slate table">
+      <span class="hero-chip"><span class="hc-dot" aria-hidden="true"></span> Chef's special today: Butter Chicken — ₹340</span>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <h2 class="demo-h2">Our menu</h2>
+      <p class="demo-sub">Tap <b>Add</b> to build your order — then send it to us on WhatsApp in one tap. Everything is cooked fresh to order.</p>
+      <ul class="rate-list">
+        <li>
+          <span><span class="r-name">Butter Chicken</span><span class="r-desc">Char-grilled chicken simmered in creamy tomato gravy</span></span>
+          <span class="r-price">₹340</span>
+          <button type="button" class="add-btn" data-add="Butter Chicken" data-price="340" data-unit="plate" data-add-label="Add">Add</button>
+        </li>
+        <li>
+          <span><span class="r-name">Paneer Butter Masala</span><span class="r-desc">Soft paneer in a rich makhani gravy</span></span>
+          <span class="r-price">₹280</span>
+          <button type="button" class="add-btn" data-add="Paneer Butter Masala" data-price="280" data-unit="plate" data-add-label="Add">Add</button>
+        </li>
+        <li>
+          <span><span class="r-name">Dal Tadka</span><span class="r-desc">Yellow dal finished with ghee-garlic tempering</span></span>
+          <span class="r-price">₹220</span>
+          <button type="button" class="add-btn" data-add="Dal Tadka" data-price="220" data-unit="bowl" data-add-label="Add">Add</button>
+        </li>
+        <li>
+          <span><span class="r-name">Subz Dum Biryani</span><span class="r-desc">Layered saffron rice with vegetables &amp; fried onions</span></span>
+          <span class="r-price">₹240</span>
+          <button type="button" class="add-btn" data-add="Subz Dum Biryani" data-price="240" data-unit="plate" data-add-label="Add">Add</button>
+        </li>
+        <li>
+          <span><span class="r-name">Jeera Rice</span><span class="r-desc">Basmati tossed with roasted cumin</span></span>
+          <span class="r-price">₹160</span>
+          <button type="button" class="add-btn" data-add="Jeera Rice" data-price="160" data-unit="plate" data-add-label="Add">Add</button>
+        </li>
+        <li>
+          <span><span class="r-name">Garlic Naan</span><span class="r-desc">From the tandoor, brushed with butter</span></span>
+          <span class="r-price">₹60</span>
+          <button type="button" class="add-btn" data-add="Garlic Naan" data-price="60" data-unit="pc" data-add-label="Add">Add</button>
+        </li>
+        <li>
+          <span><span class="r-name">Gulab Jamun (2 pc)</span><span class="r-desc">Warm, served with a little rabri</span></span>
+          <span class="r-price">₹120</span>
+          <button type="button" class="add-btn" data-add="Gulab Jamun (2 pc)" data-price="120" data-unit="plate" data-add-label="Add">Add</button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="orderSection" class="tint-sec" style="padding-top:40px;padding-bottom:40px">
+    <div class="wrap">
+      <div class="order-box">
+        <h3>Your order</h3>
+        <div id="orderList" aria-live="polite"></div>
+        <a class="btn btn-demo-wa btn-block" id="orderWa" href="#" style="margin-top:18px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="specials">
+    <div class="wrap">
+      <h2 class="demo-h2">Chef's specials &amp; combos</h2>
+      <p class="demo-sub">Weekend plans sorted — generous combos for families and small groups.</p>
+      <div class="card-grid cols3">
+        <div class="info-card">
+          <h3>Saffron Thali</h3>
+          <p>Dal tadka, seasonal sabzi, jeera rice, 2 naan, salad, papad and gulab jamun.</p>
+          <p class="big-rate">₹399</p>
+          <button type="button" class="add-btn" data-add="Saffron Thali" data-price="399" data-unit="thali" data-add-label="Add" style="margin:12px 0 0">Add</button>
+        </div>
+        <div class="info-card">
+          <h3>Family Feast (Serves 4)</h3>
+          <p>Butter chicken, paneer masala, biryani, dal, 6 naan and dessert for everyone.</p>
+          <p class="big-rate">₹999</p>
+          <button type="button" class="add-btn" data-add="Family Feast (serves 4)" data-price="999" data-unit="combo" data-add-label="Add" style="margin:12px 0 0">Add</button>
+        </div>
+        <div class="info-card">
+          <h3>Tandoor Nights — Fri &amp; Sat</h3>
+          <p>Live tandoor counter after 7 PM. Unlimited starters with any main course.</p>
+          <p class="big-rate">₹599 <small>/person</small></p>
+          <button type="button" class="add-btn" data-add="Tandoor Nights (per person)" data-price="599" data-unit="person" data-add-label="Add" style="margin:12px 0 0">Add</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="tint-sec">
+    <div class="wrap">
+      <h2 class="demo-h2">From our kitchen</h2>
+      <p class="demo-sub">Your real website will feature your own dishes and your dining room — I can shoot them on my phone during a visit.</p>
+      <div class="gallery">
+        <figure>
+          <img src="../../assets/img/restaurant-dish.jpg" width="900" height="600" alt="Butter chicken with a cream swirl in a copper bowl" loading="lazy">
+          <figcaption>Signature butter chicken, finished to order</figcaption>
+        </figure>
+        <figure>
+          <img src="../../assets/img/restaurant-hero.jpg" width="1100" height="922" alt="Full table spread of Indian dishes and breads" loading="lazy" style="object-position:left">
+          <figcaption>The full Saffron Table spread — biryani, curries and fresh naan</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <h2 class="demo-h2">Visit us</h2>
+      <p class="demo-sub">On the main road in Sikandra — look for the warm amber lights.</p>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Opening hours</h3>
+          <div class="time-table" style="border:none;box-shadow:none">
+            <div class="t-row"><span>Monday – Friday</span><b>11:00 AM – 11:00 PM</b></div>
+            <div class="t-row"><span>Weekends</span><b>10:00 AM – 11:30 PM</b></div>
+            <div class="t-row"><span>Kitchen closes</span><b>30 min before closing</b></div>
+          </div>
+        </div>
+        <div class="visit-card">
+          <h3>Find us</h3>
+          <p>Main Road, Sikandra, Agra. Parking available right outside.</p>
+          <a class="btn btn-demo-main" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Sikandra+Agra" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-demo-wa" href="tel:+91XXXXXXXXXX" data-call style="margin-top:10px">Call the Restaurant</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="demo-footer">
+  <div class="wrap">
+    <p class="f-name">Saffron Table (Demo)</p>
+    <p>This is a sample website — the name, menu and prices are illustrative. Your real site will use your name, your menu and your colours, designed by Adarsh Lawania.</p>
+    <p><a href="../../index.html">← Back to Adarsh Lawania</a> · <a href="../../index.html#pricing">See pricing</a></p>
+  </div>
+</footer>
+
+<div class="demo-bar">
+  <a class="call-btn" href="tel:+91XXXXXXXXXX" data-call aria-label="Call us">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+  </a>
+  <a class="btn btn-demo-wa" id="orderWaBar" href="#orderSection">Order on WhatsApp</a>
+</div>
+
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/demo.js"></script>
+</body>
+</html>
