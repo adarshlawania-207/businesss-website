@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adarsh Lawania: Agra ki dukaano ke liye website</title>
+<meta name="description" content="Mobile par chalne wali website. Pehle demo dekhiye. Sikandra, Agra.">
+<meta name="theme-color" content="#12355B">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adarsh Lawania: Agra ki dukaano ke liye website">
+<meta property="og:description" content="Mobile par chalne wali website. Pehle demo dekhiye. Sikandra, Agra.">
+<!-- Domain pakka hone par og:image mein poora URL likhein, jaise https://aapkidukaan.in/assets/img/og-image.jpg -->
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adarsh Lawania: Agra ki dukaano ke liye website">
+<meta name="twitter:description" content="Mobile par chalne wali website. Pehle demo dekhiye. Sikandra, Agra.">
+<meta name="twitter:image" content="assets/img/og-image.jpg">
+<!-- Google Search Console: site live hone par verification code yahan daalein.
+     Cloudflare Web Analytics ka script bhi yahan jud sakta hai (dono free hain). -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Adarsh Lawania — Website banwayein","description":"Mobile par chalne wali website. Pehle demo dekhiye. Sikandra, Agra.","email":"adarshlawania@gmail.com","areaServed":"Sikandra, Agra","address":{"@type":"PostalAddress","addressLocality":"Sikandra","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============ 4.1 Top bar ============ -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Adarsh Lawania — Website banwayein">
+      <span class="brand-name">Adarsh Lawania</span>
+      <span class="brand-sub">Website banwayein</span>
+    </a>
+    <nav class="mainnav" aria-label="Main menu">
+      <a href="#samples">Samples</a>
+      <a href="#price">Price</a>
+      <a href="#about">Mere baare mein</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-wa" data-wa-msg="Namaste Adarsh, mujhe apni dukaan ke liye website banwani hai." href="#">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+      WhatsApp karein
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ 4.2 First screen, live preview ke saath ============ -->
+<div class="hero">
+  <div class="awning" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Aapki dukaan, ab <span class="hl">internet par bhi</span></h1>
+      <p class="hero-sub">Main Adarsh, Sikandra (Agra) se. Dukaan, coaching, salon aur clinic ke liye mobile par achhi chalne wali website banata hoon. Neeche apni dukaan ka naam likh kar dekhiye.</p>
+      <label class="shop-label" for="shopName">Dukaan ka naam:</label>
+      <input class="shop-input" id="shopName" type="text" placeholder="Jaise: Ramesh Mithai Wala" autocomplete="off" maxlength="60">
+      <div class="type-row" role="group" aria-label="Business ka type chunein">
+        <button type="button" class="type-btn" data-type="mithai" aria-pressed="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="m8.5 10-4.8-3.2v10.4L8.5 14"/><path d="m15.5 10 4.8-3.2v10.4L15.5 14"/></svg>
+          Mithai
+        </button>
+        <button type="button" class="type-btn" data-type="coaching" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2Z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7Z"/></svg>
+          Coaching
+        </button>
+        <button type="button" class="type-btn" data-type="salon" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/></svg>
+          Salon
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-preview">
+      <div class="signboard-wrap">
+        <div class="signboard" id="signboard">
+          <span class="screw tl" aria-hidden="true"></span><span class="screw tr" aria-hidden="true"></span>
+          <span class="screw bl" aria-hidden="true"></span><span class="screw br" aria-hidden="true"></span>
+          <div class="signboard-name" id="signName">Aapki Dukaan</div>
+          <div class="signboard-sub" id="signSub">Mithai shop · Sikandra, Agra</div>
+        </div>
+      </div>
+      <div class="phone theme-mithai" id="phonePreview" aria-label="Phone mein preview">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="phone-head">
+          <div class="p-name" id="pName">Aapki Dukaan</div>
+          <div class="p-tag" id="pTag">Shuddh mithai · Roz taazi</div>
+        </div>
+        <img class="phone-img" id="pImg" src="assets/img/mithai-hero.jpg" width="1100" height="733" alt="Mithai ki dukaan — kaju katli, laddu aur gulab jamun">
+        <div class="phone-body">
+          <p class="p-offer" id="pOffer">Aaj ki khaas: Kaju Katli</p>
+          <div id="pRows">
+            <div class="phone-row"><span>Kaju Katli</span><b>₹880/kg</b></div>
+            <div class="phone-row"><span>Motichur Laddu</span><b>₹420/kg</b></div>
+          </div>
+          <span class="phone-cta">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+            <span id="pCta">WhatsApp par order karein</span>
+          </span>
+        </div>
+        <div class="phone-foot">Subah 8:00 – Raat 10:00 · Sikandra, Agra</div>
+      </div>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-wa" id="heroWa" href="#" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+        Yeh website WhatsApp par mangwayein
+      </a>
+      <a class="btn btn-marigold" id="heroSample" href="demo/mithai/">
+        Sample dekhein
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 4.3 Trust strip ============ -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <span class="trust-item">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      Agra ka local student
+    </span>
+    <span class="trust-item">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+      Pehle demo, phir faisla
+    </span>
+    <span class="trust-item">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 13h4M10 17h4"/></svg>
+      Price aur din likhit mein
+    </span>
+  </div>
+</div>
+
+<!-- ============ 4.4 Website se kya fayda ============ -->
+<section id="fayda">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Fayda</span>
+      <h2>Website se kya fayda?</h2>
+      <p>WhatsApp par baat hoti hai, website par poori jaankari ek jagah milti hai — naye grahak ko bhi.</p>
+    </div>
+    <div class="fayda-grid">
+      <ul class="benefit-list">
+        <li>
+          <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <p><strong>Kabhi bhi jaankari:</strong> Grahak aapka address, timing aur photos kabhi bhi dekh sakta hai.</p>
+        </li>
+        <li>
+          <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+          <p><strong>Seedha sampark:</strong> Ek button se seedha call ya WhatsApp.</p>
+        </li>
+        <li>
+          <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2Z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7Z"/></svg></span>
+          <p><strong>Sab kuchh ek link mein:</strong> Menu, rate list ya course list ek hi link mein.</p>
+        </li>
+        <li>
+          <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <p><strong>Map se rasta:</strong> Map se grahak seedha dukaan tak pahunche.</p>
+        </li>
+        <li>
+          <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 17v4M17 21h4"/></svg></span>
+          <p><strong>Counter par QR code:</strong> Scan karte hi sab jaankari.</p>
+        </li>
+      </ul>
+
+      <div class="standee-box">
+        <div class="standee" role="img" aria-label="Counter par rakhne wala QR standee — scan karke sample website khulegi">
+          <div class="standee-top">SCAN KAREIN</div>
+          <div class="standee-qr" data-qr="/demo/mithai"></div>
+          <p class="standee-cap">Sample website dekhein</p>
+          <p class="standee-sub">Phone ka camera is QR par rakhein — mithai shop ka sample khulega.</p>
+        </div>
+        <div class="standee-base" aria-hidden="true"></div>
+        <a class="standee-link" data-qr-link href="demo/mithai/">Ya yahan dabayein — Sample kholein</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.5 Kin businesses ke liye ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Kiske liye</span>
+      <h2>Kin businesses ke liye website banegi?</h2>
+    </div>
+    <ul class="types-grid">
+      <li class="type-item">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="m8.5 10-4.8-3.2v10.4L8.5 14"/><path d="m15.5 10 4.8-3.2v10.4L15.5 14"/></svg></span>
+        <span><b>Khane ki dukaan</b><span>Mithai, restaurant, cafe, bakery</span></span>
+      </li>
+      <li class="type-item">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2Z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7Z"/></svg></span>
+        <span><b>Padhai</b><span>Coaching, school, library, tuition centre</span></span>
+      </li>
+      <li class="type-item">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/></svg></span>
+        <span><b>Beauty aur fitness</b><span>Salon, parlour, gym</span></span>
+      </li>
+      <li class="type-item">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><rect x="2.5" y="2.5" width="19" height="19" rx="4"/></svg></span>
+        <span><b>Sehat</b><span>Clinic, medical store</span></span>
+      </li>
+      <li class="type-item">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/></svg></span>
+        <span><b>Har dukaan</b><span>Kapde, furniture, hardware, electronics ki dukaan</span></span>
+      </li>
+      <li class="type-item">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg></span>
+        <span><b>Event service</b><span>Photographer, tent house, event service</span></span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 4.6 Sample websites ============ -->
+<section id="samples" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Samples</span>
+      <h2>Teen sample websites dekhein</h2>
+    </div>
+    <p class="disclaimer">Yeh sample websites hain, asli client nahi. Aapki website aapke naam, photo aur rang ke saath banegi.</p>
+  </div>
+
+  <article class="sample-band band-mithai">
+    <div class="wrap sample-grid">
+      <div class="sample-phone">
+        <div class="phone theme-mithai" aria-hidden="true">
+          <div class="phone-notch"></div>
+          <div class="phone-head"><div class="p-name">Radheshyam Mithai Wala</div><div class="p-tag">Shuddh mithai · Roz taazi</div></div>
+          <img class="phone-img" src="assets/img/mithai-hero.jpg" width="1100" height="733" alt="" loading="lazy">
+          <div class="phone-body">
+            <p class="p-offer">Aaj ki khaas: Kaju Katli</p>
+            <div class="phone-row"><span>Kaju Katli</span><b>₹880/kg</b></div>
+            <div class="phone-row"><span>Motichur Laddu</span><b>₹420/kg</b></div>
+            <span class="phone-cta">WhatsApp par order karein</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="sample-brandline" style="color:#8A4A08">Sample · Mithai shop</p>
+        <h3 style="color:#8A3B06">Mithai shop ki website</h3>
+        <p>Rate list, tyohar ke gift box aur WhatsApp par order — sab ek page par, dukaan jaisi sajawat ke saath.</p>
+        <ul class="sample-points"><li>Best sellers rate ke saath</li><li>Order list WhatsApp par</li><li>Timing aur map</li></ul>
+        <a class="btn btn-blue" href="demo/mithai/">Sample kholein</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="sample-band band-coaching">
+    <div class="wrap sample-grid flip">
+      <div class="sample-phone">
+        <div class="phone theme-coaching" aria-hidden="true">
+          <div class="phone-notch"></div>
+          <div class="phone-head"><div class="p-name">Lakshya Coaching Classes</div><div class="p-tag">Class 6–12 · Maths aur Science</div></div>
+          <img class="phone-img" src="assets/img/coaching.jpg" width="1100" height="733" alt="" loading="lazy">
+          <div class="phone-body">
+            <p class="p-offer">Class 10 Maths — shaam 5 baje batch</p>
+            <div class="phone-row"><span>Class 9–10</span><b>₹1,200/mahina</b></div>
+            <div class="phone-row"><span>Class 11–12 (PCM)</span><b>₹2,000/mahina</b></div>
+            <span class="phone-cta">Free demo class poochhein</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="sample-brandline" style="color:#2B3A9E">Sample · Coaching centre</p>
+        <h3 style="color:#232C7A">Coaching centre ki website</h3>
+        <p>Courses, batch ke samay, fees aur admission poochhne ka form — parents ko sab phone par dikhega.</p>
+        <ul class="sample-points"><li>Courses aur fees</li><li>Batch timings</li><li>Free demo class form</li></ul>
+        <a class="btn btn-blue" href="demo/coaching/">Sample kholein</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="sample-band band-salon">
+    <div class="wrap sample-grid">
+      <div class="sample-phone">
+        <div class="phone theme-salon" aria-hidden="true">
+          <div class="phone-notch"></div>
+          <div class="phone-head"><div class="p-name">Glow Studio Salon</div><div class="p-tag">Hair · Facial · Bridal makeup</div></div>
+          <img class="phone-img" src="assets/img/salon-interior.jpg" width="1100" height="733" alt="" loading="lazy">
+          <div class="phone-body">
+            <p class="p-offer">Haircut ₹199 se shuru</p>
+            <div class="phone-row"><span>Hair Spa</span><b>₹599 se</b></div>
+            <div class="phone-row"><span>Facial</span><b>₹799 se</b></div>
+            <span class="phone-cta">Appointment lein</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="sample-brandline" style="color:#9C2663">Sample · Salon</p>
+        <h3 style="color:#8E2A5C">Salon ki website</h3>
+        <p>Services ke rate, kaam ki photos aur appointment ka button — sirf ek tap mein baat ho jayegi.</p>
+        <ul class="sample-points"><li>Services rate ke saath</li><li>Kaam ki photos</li><li>Appointment WhatsApp par</li></ul>
+        <a class="btn btn-blue" href="demo/salon/">Sample kholein</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 4.7 Har website mein kya milega ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Andar kya milega</span>
+      <h2>Har website mein kya milega?</h2>
+    </div>
+    <ul class="feat-grid">
+      <li class="feat">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+        <b>Mobile aur computer dono</b><p>Mobile aur computer dono par sahi dikhegi.</p>
+      </li>
+      <li class="feat">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+        <b>Teen button</b><p>Call, WhatsApp aur Google Map button.</p>
+      </li>
+      <li class="feat">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></span>
+        <b>Aapki jaankari</b><p>Aapki photos, timing aur services.</p>
+      </li>
+      <li class="feat">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg></span>
+        <b>Share karne par achha preview</b><p>WhatsApp par link bhejne par achha preview dikhega.</p>
+      </li>
+      <li class="feat">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 17v4M17 21h4"/></svg></span>
+        <b>QR code</b><p>Counter par rakhne ke liye QR code print karne ke liye.</p>
+      </li>
+      <li class="feat">
+        <span class="b-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <b>Free SSL</b><p>Free SSL (address ke saath taala) — website surakshit rahegi.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 4.8 Price ============ -->
+<section class="price-sec" id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Price</span>
+      <h2>Seedha price, koi chhupa charge nahi</h2>
+      <p>Kaam, price aur din WhatsApp par likhit mein milenge — kharidne se pehle.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-board">
+        <h3>Basic</h3>
+        <p class="p-for">Chhoti dukaan ke liye — sabse zaroori jaankari ek page par.</p>
+        <div class="price-amt">₹2,999</div>
+        <div class="price-per">ek baar ka kharcha</div>
+        <span class="price-days"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>3–4 din</span>
+        <ul class="price-feats">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>1 page</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aapki photos, timing aur services</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Call, WhatsApp aur Map button</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>QR code print ke liye</li>
+        </ul>
+        <a class="btn btn-outline" data-wa-msg="Namaste Adarsh, mujhe Basic package (₹2,999) ke baare mein jaankari chahiye." href="#">Basic ke liye poochhein</a>
+      </div>
+
+      <div class="price-board featured">
+        <h3>Business</h3>
+        <p class="p-for">Baar-baar update chahiye to — gallery, form aur Google setup ke saath.</p>
+        <div class="price-amt">₹5,999</div>
+        <div class="price-per">ek baar ka kharcha</div>
+        <span class="price-days"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>5–7 din</span>
+        <ul class="price-feats">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>5 pages tak</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Photo gallery</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Enquiry form (WhatsApp par)</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Google setup (Map par dukaan)</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Basic package ki sab cheezein</li>
+        </ul>
+        <a class="btn btn-marigold" data-wa-msg="Namaste Adarsh, mujhe Business package (₹5,999) ke baare mein jaankari chahiye." href="#">Business ke liye poochhein</a>
+      </div>
+
+      <div class="price-board">
+        <h3>Catalogue</h3>
+        <p class="p-for">Bahut saare products hain to — list dikhao, order WhatsApp par lo.</p>
+        <div class="price-amt">₹9,999 <span style="font-size:20px">se</span></div>
+        <div class="price-per">ek baar ka kharcha</div>
+        <span class="price-days"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10–14 din</span>
+        <ul class="price-feats">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Products ki list rate ke saath</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>WhatsApp par order</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Business package ki sab cheezein</li>
+        </ul>
+        <a class="btn btn-outline" data-wa-msg="Namaste Adarsh, mujhe Catalogue package (₹9,999 se) ke baare mein jaankari chahiye." href="#">Catalogue ke liye poochhein</a>
+      </div>
+    </div>
+
+    <div class="price-notes">
+      <div class="note-box">
+        <b>Alag se kharcha</b>
+        <p>Domain (jaise aapkidukaan.in) lagbhag ₹900 saal ka. Renewal rate kharidne se pehle bataya jayega.</p>
+      </div>
+      <div class="note-box">
+        <b>Extra service (optional)</b>
+        <p>Google Business Profile setup, Hindi version, QR standee design, saal bhar ki dekhbhaal (₹999/saal, chhote changes).</p>
+      </div>
+      <div class="note-box note-warn" style="grid-column:1/-1">
+        <b>Online payment ke baare mein</b>
+        <p>Client ki website par online payment lena alag kaam hai. Uski fees alag se batayi jayegi — pehle demo mein dikha kar, tabhi aage badhenge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.9 Kaise kaam hota hai ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Tariqa</span>
+      <h2>Kaise kaam hota hai?</h2>
+      <p>Pehle free demo dekhein — paisa tabhi dein jab kaam pasand aaye.</p>
+    </div>
+    <ol class="process">
+      <li>
+        <span class="step-num">1</span>
+        <div><h3>Baat</h3><p>WhatsApp ya dukaan par, 15 minute.</p></div>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <div><h3>Free demo</h3><p>Aapke naam ke saath pehli screen. Pehle demo, phir faisla.</p></div>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <div><h3>Advance</h3><p>Demo pasand aaye to 50% payment.</p></div>
+      </li>
+      <li>
+        <span class="step-num">4</span>
+        <div><h3>Website banegi</h3><p>Aapki photos aur changes ke saath poori website taiyaar.</p></div>
+      </li>
+      <li>
+        <span class="step-num">5</span>
+        <div><h3>Live</h3><p>Baaki 50%, link aur QR code aapka. Domain bhi aapke naam par.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 4.10 Mere baare mein + 4.11 Mera vaada ============ -->
+<section class="about-sec" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <!-- APNI ASLI PHOTO YAHAN LAGAYEIN: assets/img/adars-photo.jpg naam ki file bana kar neeche wali image badal dein -->
+      <div class="about-photo">
+        <img src="assets/img/adars-portrait.jpg" width="800" height="1200" alt="Adarsh Lawania ki tasveer" loading="lazy">
+        <div class="name-board">Adarsh Lawania · Sikandra, Agra</div>
+      </div>
+      <div class="about-text">
+        <span class="kicker">Mere baare mein</span>
+        <h2>Namaste, main Adarsh Lawania hoon.</h2>
+        <p>Sikandra, Agra mein rehta hoon aur HCST Agra mein B.Tech Computer Science (1st year) padh raha hoon. Hindi aur English dono mein baat kar sakta hoon.</p>
+        <p>Website main khud design aur code karta hoon, isliye aapki baat seedha mujhse hogi. Paas mein hoon, to zaroorat par dukaan par aa sakta hoon.</p>
+        <p>Abhi main apne pehle business clients bana raha hoon. Isliye price kam hai aur har client ko poora dhyaan milta hai.</p>
+        <p><strong>Maine kya banaya hai, in simple words:</strong></p>
+        <ul class="proj-list">
+          <li><strong>CodeSync:</strong> online editor jisme kai log ek saath kaam kar sakte hain.</li>
+          <li><strong>Nebula OS:</strong> browser ke andar chalne wala chhota computer jaisa system.</li>
+          <li><strong>CampusChain:</strong> HexWartz 2026 hackathon (Sharda University, Agra) ke liye attendance system ka design.</li>
+          <li><strong>Meri portfolio website.</strong></li>
+        </ul>
+        <p>Yeh mere software projects hain. Business website ke example upar samples mein hain.</p>
+        <p><a class="portfolio-link" href="https://github.com/adarshlawania-207" target="_blank" rel="noopener">Technical portfolio dekhein →</a></p>
+      </div>
+    </div>
+
+    <div class="vaada">
+      <h3>Mera vaada</h3>
+      <ul class="vaada-grid">
+        <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Demo dekhe bina koi payment nahi.</li>
+        <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Kaam, price aur din WhatsApp par likhit mein.</li>
+        <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Domain aapke naam par rahega.</li>
+        <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Live hone ke 1 mahine tak chhote changes free (text, rate, photo).</li>
+        <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Koi chhupa hua charge nahi.</li>
+        <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Der hone wali ho to pehle bataunga.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4.12 Reviews: pehle asli review aane par hi ye hissa khulega. Abhi chhupa rakha hai. -->
+
+<!-- ============ 4.13 Sawaal-jawab ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Sawaal-jawab</span>
+      <h2>Aksar poochhe jaane wale sawaal</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Website kyun, jab WhatsApp hai?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>WhatsApp baat ke liye hai. Website par poori jaankari ek jagah milti hai, naye grahak ko bhi.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Kitne din lagenge?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>Poori details aur photos milne ke baad 3 se 14 din, package ke hisaab se.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Mujhe computer nahi aata.<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>Zaroorat nahi. Aap bas WhatsApp par bataiye.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Photos nahi hain.<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>Main phone se le lunga.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Baad mein rate badalna ho to?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>WhatsApp par bhej dijiye. Pehle mahine free, uske baad chhota charge ya saal ka plan.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Kya Google par sabse upar aayegi?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>Iska vaada koi imaandari se nahi kar sakta. Main basic Google setup theek se karunga.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Aap student hain, baad mein milenge?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><div class="faq-a-in"><p>Domain aapke naam par hoga, aur website ki files bhi aapko dunga.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.14 Contact ============ -->
+<section class="contact-sec" id="contact">
+  <div class="wrap">
+    <h2>Apni website ki baat karein</h2>
+    <p class="lead">Form bhar dijiye ya seedha WhatsApp kar dijiye — pehla demo bilkul free hai.</p>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-btns">
+          <a class="btn btn-wa" data-wa-msg="Namaste Adarsh, mujhe apni dukaan ke liye website banwani hai. Pehle free demo dekhna chahta hoon." href="#">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+            WhatsApp karein
+          </a>
+          <a class="btn btn-white-outline" data-call href="tel:+91XXXXXXXXXX">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            Call karein
+          </a>
+        </div>
+        <div class="contact-row">
+          <span class="b-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></span>
+          <span><b>WhatsApp / Call</b><span data-phone-display>+91 XXXXX XXXXX</span></span>
+        </div>
+        <div class="contact-row">
+          <span class="b-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+          <span><b>Email</b><a href="mailto:adarshlawania@gmail.com">adarshlawania@gmail.com</a></span>
+        </div>
+        <div class="contact-row">
+          <span class="b-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><b>Area</b>Sikandra, Agra</span>
+        </div>
+        <div class="contact-row">
+          <span class="b-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <span><b>Baat karne ka samay</b>College ke baad — WhatsApp par message kar dijiye, main reply karunga.</span>
+        </div>
+      </div>
+
+      <form class="form-card" id="enquiryForm">
+        <h3>Form bhariye</h3>
+        <p>Submit karte hi WhatsApp khulega — message wahan bhej dijiye.</p>
+        <div class="field">
+          <label for="fName">Aapka naam</label>
+          <input id="fName" type="text" required autocomplete="name" placeholder="Jaise: Ramesh Gupta">
+        </div>
+        <div class="field">
+          <label for="fBiz">Business ka naam</label>
+          <input id="fBiz" type="text" required placeholder="Jaise: Ramesh Mithai Wala">
+        </div>
+        <div class="field">
+          <label for="fType">Business type</label>
+          <select id="fType">
+            <option>Mithai / Restaurant / Cafe</option>
+            <option>Coaching / School / Tuition</option>
+            <option>Salon / Parlour / Gym</option>
+            <option>Clinic / Medical store</option>
+            <option>Kapde / Furniture / Hardware / Electronics dukaan</option>
+            <option>Photographer / Tent house / Event</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fNeed">Kya chahiye?</label>
+          <textarea id="fNeed" placeholder="Jaise: Mithai shop ke liye 1 page ki website, rate list ke saath"></textarea>
+        </div>
+        <button type="submit" class="btn btn-wa btn-block">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+          WhatsApp par bhejein
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 4.15 Footer ============ -->
+<footer>
+  <div class="wrap foot-in">
+    <span class="foot-name">Adarsh Lawania</span>
+    <span>WhatsApp / Call: <span data-phone-display>+91 XXXXX XXXXX</span> · Email: <a href="mailto:adarshlawania@gmail.com" style="color:#fff">adarshlawania@gmail.com</a> · Area: Sikandra, Agra</span>
+    <nav class="foot-links" aria-label="Footer menu">
+      <a href="#samples">Samples</a>
+      <a href="#price">Price</a>
+      <a href="#about">Mere baare mein</a>
+      <a href="#contact">Contact</a>
+      <a href="demo/mithai/">Mithai sample</a>
+      <a href="demo/coaching/">Coaching sample</a>
+      <a href="demo/salon/">Salon sample</a>
+    </nav>
+    <p class="foot-small">Sample websites sirf dikhane ke liye hain. · © <span id="year">2026</span> Adarsh Lawania</p>
+  </div>
+</footer>
+
+<!-- ============ 4.16 Mobile bottom bar ============ -->
+<nav class="mobile-bar" aria-label="Turant sampark">
+  <a class="mb-call" data-call href="tel:+91XXXXXXXXXX">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+    Call karein
+  </a>
+  <a class="mb-wa" data-wa-msg="Namaste Adarsh, mujhe apni dukaan ke liye website banwani hai." href="#">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+    WhatsApp karein
+  </a>
+</nav>
+
+<script src="assets/js/qrcode.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
