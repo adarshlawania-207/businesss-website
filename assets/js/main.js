@@ -1,49 +1,46 @@
-/* Main page: live preview (signboard + phone), FAQ, enquiry form */
+/* Main page: live preview, navbar, scroll reveal, FAQ, enquiry form */
 (function () {
   "use strict";
 
   /* ---------- Live preview ---------- */
   var TYPES = {
-    mithai: {
-      label: "Mithai shop",
-      img: "assets/img/mithai-hero.jpg",
-      alt: "Mithai ki dukaan — kaju katli, laddu aur gulab jamun",
-      tag: "Shuddh mithai · Roz taazi",
-      offer: "Aaj ki khaas: Kaju Katli",
-      rows: [["Kaju Katli", "₹880/kg"], ["Motichur Laddu", "₹420/kg"]],
-      cta: "WhatsApp par order karein",
-      demoPath: "demo/mithai/",
-      theme: "theme-mithai"
+    restaurant: {
+      label: "Restaurant",
+      img: "assets/img/restaurant-hero.jpg",
+      alt: "Modern Indian restaurant dishes — butter chicken, biryani and garlic naan",
+      tag: "Modern Indian dining · Agra",
+      offer: "Chef's special: Butter Chicken",
+      rows: [["Butter Chicken", "₹340"], ["Veg Biryani", "₹240"]],
+      cta: "Order on WhatsApp",
+      demoPath: "demo/restaurant/",
+      theme: "theme-restaurant"
     },
     coaching: {
-      label: "Coaching centre",
+      label: "Coaching Institute",
       img: "assets/img/coaching.jpg",
-      alt: "Coaching centre ki class — bacche padhai kar rahe hain",
-      tag: "Class 6–12 · Maths aur Science",
-      offer: "Class 10 Maths — shaam 5 baje batch",
-      rows: [["Class 9–10", "₹1,200/mahina"], ["Class 11–12 (PCM)", "₹2,000/mahina"]],
-      cta: "Free demo class poochhein",
+      alt: "Students studying in a coaching classroom",
+      tag: "Classes 6–12 · Maths & Science",
+      offer: "Class 10 batch — 5 PM batch open",
+      rows: [["Classes 9–10", "₹1,200/mo"], ["Classes 11–12 (PCM)", "₹2,000/mo"]],
+      cta: "Book a free demo class",
       demoPath: "demo/coaching/",
       theme: "theme-coaching"
     },
     salon: {
       label: "Salon",
       img: "assets/img/salon-interior.jpg",
-      alt: "Salon ke andar — styling chair aur aaina",
-      tag: "Hair · Facial · Bridal makeup",
-      offer: "Haircut ₹199 se shuru",
-      rows: [["Hair Spa", "₹599 se"], ["Facial", "₹799 se"]],
-      cta: "Appointment lein",
+      alt: "Inside a bright modern salon",
+      tag: "Hair · Skin · Bridal makeup",
+      offer: "Haircut starting at ₹199",
+      rows: [["Hair Spa", "₹599 onwards"], ["Signature Facial", "₹799 onwards"]],
+      cta: "Book appointment",
       demoPath: "demo/salon/",
       theme: "theme-salon"
     }
   };
 
-  var state = { name: "", type: "mithai" };
+  var state = { name: "", type: "restaurant" };
   var input = document.getElementById("shopName");
-  var signName = document.getElementById("signName");
-  var signSub = document.getElementById("signSub");
-  var signboard = document.getElementById("signboard");
   var phone = document.getElementById("phonePreview");
   var pName = document.getElementById("pName");
   var pImg = document.getElementById("pImg");
@@ -54,9 +51,7 @@
   var heroWa = document.getElementById("heroWa");
   var sampleBtn = document.getElementById("heroSample");
 
-  function currentName() {
-    return state.name.trim() || "Aapki Dukaan";
-  }
+  function currentName() { return state.name.trim() || "Your Business"; }
 
   function fitText(el, text, base, steps) {
     el.textContent = text;
@@ -67,19 +62,11 @@
     el.style.fontSize = size + "px";
   }
 
-  function render(swing) {
+  function render(pop) {
     var t = TYPES[state.type];
     var name = currentName();
 
-    fitText(signName, name, 30, [26, 22, 18]);
-    signSub.textContent = t.label + " · Sikandra, Agra";
-    if (swing && signboard) {
-      signboard.classList.remove("swing");
-      void signboard.offsetWidth; /* animation phir se chalane ke liye */
-      signboard.classList.add("swing");
-    }
-
-    phone.className = "phone " + t.theme;
+    phone.className = "phone " + t.theme + (pop ? " pop" : "");
     fitText(pName, name, 21, [19, 16, 14]);
     pImg.src = t.img;
     pImg.alt = t.alt;
@@ -91,7 +78,7 @@
     if (pCta) pCta.textContent = t.cta;
 
     heroWa.setAttribute("href", window.waUrl(
-      "Namaste Adarsh, mujhe " + name + " ke liye free demo chahiye. (" + t.label + ")"
+      "Hi Adarsh, I'd like a free website demo for " + name + " (" + t.label + ")."
     ));
     sampleBtn.setAttribute("href", t.demoPath);
   }
@@ -114,6 +101,25 @@
 
   render(false);
 
+  /* ---------- Navbar shadow on scroll ---------- */
+  var topbar = document.querySelector(".topbar");
+  function onScroll() { topbar.classList.toggle("scrolled", window.scrollY > 24); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+
   /* ---------- FAQ ---------- */
   document.querySelectorAll(".faq-item").forEach(function (item) {
     var btn = item.querySelector(".faq-q");
@@ -128,11 +134,11 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var lines = [
-      "Namaste Adarsh, mujhe website banwani hai.",
-      "Naam: " + document.getElementById("fName").value.trim(),
-      "Business ka naam: " + document.getElementById("fBiz").value.trim(),
+      "Hi Adarsh, I'd like a website for my business.",
+      "Name: " + document.getElementById("fName").value.trim(),
+      "Business name: " + document.getElementById("fBiz").value.trim(),
       "Business type: " + document.getElementById("fType").value,
-      "Kya chahiye: " + document.getElementById("fNeed").value.trim()
+      "What I need: " + document.getElementById("fNeed").value.trim()
     ];
     window.open(window.waUrl(lines.join("\n")), "_blank");
   });

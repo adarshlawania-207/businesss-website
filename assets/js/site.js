@@ -1,10 +1,9 @@
 /* ============================================================
-   APNA NUMBER YAHAN DAALEIN (sabse important setting)
-   Neeche wali line mein apna WhatsApp number likhein.
+   SET YOUR WHATSAPP NUMBER HERE (most important setting)
    Example: var WHATSAPP_NUMBER = "919876543210";
-   (91 = India ka code, uske baad 10 digit ka mobile number, beech mein space nahi)
+   (91 = India code + your 10-digit mobile number, no spaces)
    ============================================================ */
-var WHATSAPP_NUMBER = "91XXXXXXXXXX"; /* <-- YAHAN APNA NUMBER DAALEIN */
+var WHATSAPP_NUMBER = "91XXXXXXXXXX"; /* <-- PUT YOUR NUMBER HERE */
 
 (function () {
   "use strict";
@@ -16,29 +15,27 @@ var WHATSAPP_NUMBER = "91XXXXXXXXXX"; /* <-- YAHAN APNA NUMBER DAALEIN */
 
   var numberValid = /^91\d{10}$/.test(WHATSAPP_NUMBER);
 
-  /* Jahan number dikhana hai, wahan ye apne-aap bhar jayega */
   document.querySelectorAll("[data-phone-display]").forEach(function (el) {
     el.textContent = numberValid
       ? "+91 " + WHATSAPP_NUMBER.slice(2, 7) + " " + WHATSAPP_NUMBER.slice(7)
       : "+91 XXXXX XXXXX";
   });
 
-  /* Call buttons ko sahi number par lagao */
   document.querySelectorAll("[data-call]").forEach(function (el) {
     if (numberValid) el.setAttribute("href", "tel:+" + WHATSAPP_NUMBER);
   });
 
-  /* WhatsApp buttons: data-wa-msg mein ready message likha hota hai */
   document.querySelectorAll("[data-wa-msg]").forEach(function (el) {
     el.setAttribute("href", waUrl(el.getAttribute("data-wa-msg")));
     el.setAttribute("target", "_blank");
     el.setAttribute("rel", "noopener");
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  /* QR counter standee — QR website ke address se apne-aap banta hai,
-     taaki jahan bhi website live ho, scan karke sample khule. */
+  /* QR card — generated from the current site address, so scanning
+     works wherever the site is live. Falls back to a plain link. */
   document.querySelectorAll("[data-qr]").forEach(function (el) {
     var path = el.getAttribute("data-qr");
     var url = window.location.origin + path;
@@ -49,9 +46,9 @@ var WHATSAPP_NUMBER = "91XXXXXXXXXX"; /* <-- YAHAN APNA NUMBER DAALEIN */
         qr.addData(url);
         qr.make();
         el.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 6, scalable: true });
-      } catch (e) { /* neeche link fallback hai */ }
+      } catch (e) { /* link fallback below */ }
     }
     var link = el.parentNode.querySelector("[data-qr-link]");
-    if (link) link.setAttribute("href", path === "/demo/mithai" ? "demo/mithai/" : path.replace(/^\//, ""));
+    if (link) link.setAttribute("href", path.replace(/^\//, "") + "/");
   });
 })();
